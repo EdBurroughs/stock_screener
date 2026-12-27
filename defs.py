@@ -1,0 +1,1 @@
+COMPANY_DATA_FOLDER = './company_data'
