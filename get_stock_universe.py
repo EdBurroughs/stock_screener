@@ -3,6 +3,8 @@ import pandas as pd
 import time
 
 #todo: add filters for roce etc in intial screen
+MIN_ROTC_PREFILTER = 15.0
+MIN_EBITDA_MARGIN_PREFILTER = 15.0
 
 def get_stock_universe():
     universe_raw_df = run_initial_query()
@@ -13,12 +15,15 @@ def get_stock_universe():
 
 def run_initial_query(min_ttm_gross_margin = 60, min_ttm_int_cover=15, min_avg_vol = 10_000):
     
-    print(f"Screening stocks: \n min_gross_margin: {min_ttm_gross_margin} \n min_interest_cover: {min_ttm_int_cover} \n min_avg_volume: {min_avg_vol} \n")
+    print(f"Screening stocks: \n min_gross_margin: {min_ttm_gross_margin} \n min_interest_cover: {min_ttm_int_cover} \n min_avg_volume: {min_avg_vol} \n min_rotc: {MIN_ROTC_PREFILTER} \n min_ebitda_margin: {MIN_EBITDA_MARGIN_PREFILTER}")
+  
     
     filters = [
         EquityQuery("gt", ["grossprofitmargin.lasttwelvemonths", min_ttm_gross_margin]),
         EquityQuery("gt", ["ebitinterestexpense.lasttwelvemonths", min_ttm_int_cover]),
-        EquityQuery("gt", ["avgdailyvol3m", min_avg_vol])
+        EquityQuery("gt", ["avgdailyvol3m", min_avg_vol]),
+        EquityQuery("gt",["returnontotalcapital.lasttwelvemonths",MIN_ROTC_PREFILTER]),
+        EquityQuery("gt",["ebitdamargin.lasttwelvemonths", MIN_EBITDA_MARGIN_PREFILTER])
     ]
 
     results = []
@@ -44,7 +49,6 @@ def cleanse_data(df: pd.DataFrame):
         'longName',
         'symbol',
         'exchange',   
-        'fiftyTwoWeekChangePercent',
         'trailingAnnualDividendYield',
         'dividendYield',
         'region',
@@ -52,7 +56,6 @@ def cleanse_data(df: pd.DataFrame):
         'financialCurrency',
         'marketCap',
         'averageDailyVolume3Month',
-        'fiftyTwoWeekRange',
         'dividendDate',
         'sharesOutstanding',	
         'impliedSharesOutstanding',
