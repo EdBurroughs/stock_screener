@@ -27,7 +27,7 @@ def get_stock_universe_V2():
     print('Testing for missing valuation metrics ')
     
     for field, threshold in filters.items():
-        others = [EquityQuery('gte',[f,t]) for f,t in filters.items() if f !=filter]
+        others = [EquityQuery('gte',[f,t]) for f,t in filters.items() if f !=field]
 
         #stocks that pass INCLUDING all filters
         passed = initial_filter
@@ -79,12 +79,16 @@ def cleanse_data(df: pd.DataFrame):
         'currency',
         'financialCurrency',
         'averageDailyVolume3Month'
-
     ]
     df = df.reindex(columns=keep_columns)
     #prefer exchanges where currecies match reporting currency
     df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
-    df = df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False]).drop_duplicates('longName')
+    df['name_key'] = df['longName'].fillna(df['symbol'])
+
+    df = (df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False])
+          .drop_duplicates('name_key')
+          .drop(columns='name_key')
+    )
     return df
 
 

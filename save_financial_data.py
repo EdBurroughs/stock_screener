@@ -16,7 +16,7 @@ def save_financial_data(ticker:str,period='6y',interval='1d'):
     #check if any dataframes are empty; if so raise an error:
     empty_dfs = [name for name, df in data_frames.items() if df.empty]
     if empty_dfs or price_data.empty:
-        raise ValueError(f"Missing data: {empty_dfs or price_data}")
+        raise ValueError(f"Missing data: {empty_dfs or 'price_data'}")
 
     #strip out timezone info
     price_data.index = price_data.index.tz_localize(None)
