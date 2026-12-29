@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 import time
 import json
-from datetime import date
+import datetime
 
 def get_stock_universe_V2():
    
@@ -48,8 +48,9 @@ def get_stock_universe_V2():
         missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
 
     df = cleanse_data(initial_filter)
-   
-    df.to_csv(DATA/f"stock_universe_{date.today()}.csv", index=False)
+    date_time = datetime.datetime.now()
+
+    df.to_csv(DATA/f"stock_universe_{date_time.strftime("%c")}_.csv", index=False)
 
 
 def run_equity_query(query_list: list):
@@ -73,6 +74,7 @@ def run_equity_query(query_list: list):
 def cleanse_data(df: pd.DataFrame):
     keep_columns = [
         'longName',
+        'shortName',
         'symbol',
         'exchange',   
         'region',
@@ -83,7 +85,12 @@ def cleanse_data(df: pd.DataFrame):
     df = df.reindex(columns=keep_columns)
     #prefer exchanges where currecies match reporting currency
     df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
-    df['name_key'] = df['longName'].fillna(df['symbol'])
+    df['name_key'] = (df['longName'].replace('',pd.NA)
+                      .fillna(df['shortName'])
+                      .fillna(df['symbol']))
+    
+    #lowecase and strip so that alternate listings dont pass through
+    df['name_key'] = df['name_key'].str.lower().str.strip()
 
     df = (df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False])
           .drop_duplicates('name_key')
