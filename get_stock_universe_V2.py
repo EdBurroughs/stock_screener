@@ -1,0 +1,90 @@
+from yfinance import EquityQuery, screen
+import pandas as pd
+from pathlib import Path
+import time
+import json
+
+def get_stock_universe_V2():
+   
+    DATA = Path('./company_data')
+    DATA.mkdir(parents=True, exist_ok=True)
+
+    filters = {
+    "grossprofitmargin.lasttwelvemonths": 60,
+    "ebitinterestexpense.lasttwelvemonths": 15,
+    "returnontotalcapital.lasttwelvemonths": 15,
+    "ebitdamargin.lasttwelvemonths": 15,
+    }
+    print('Scanning for stocks with:')
+    print(json.dumps(filters))
+
+
+    min_volume = EquityQuery('gte',['avgdailyvol3m', 50_000])
+    initial_filter = run_equity_query([min_volume] + [EquityQuery('gte',[f,t]) for f,t in filters.items()])
+
+    print(f"{len(initial_filter.index)} passed initial screening")
+    print('Testing for missing valuation metrics ')
+    
+    for field, threshold in filters.items():
+        others = [EquityQuery('gte',[f,t]) for f,t in filters.items() if f !=filter]
+
+        #stocks that pass INCLUDING all filters
+        passed = initial_filter
+   
+        #stocks that pass all EXCEPT the current filter
+        everyone = run_equity_query(others + [min_volume])
+
+        #stocks that fail INCLUDING the current filter
+        failed = run_equity_query(others + [min_volume] + [EquityQuery("lt", [field, threshold])])
+        
+        #sybols with a known value for the currently excluded filter
+        has_known_val = set(passed['symbol']) | set(failed['symbol'])
+
+        #symbols that are in everyone but do not have a value for the currently excluded filter
+        #hence we know that the query fails to provide a value for that filter
+        missing = everyone[~everyone['symbol'].isin(has_known_val)]
+
+        missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
+
+    df = cleanse_data(initial_filter)
+    df.to_csv(DATA/'stock_universe.csv', index=False)
+
+
+def run_equity_query(query_list: list):
+    query = EquityQuery('and', query_list)
+    results = []
+    offset= 0
+    while True:
+        page = screen(query ,offset=offset,size=250)
+        results += [{**q} for q in page["quotes"]]
+        offset += 250
+        time.sleep(1)
+
+        if not page["quotes"] or offset >= page["total"]:
+            break
+
+    if not results:
+        return pd.DataFrame(columns=['symbol']) #avoiding key error if no matches
+    return pd.DataFrame(results).drop_duplicates("symbol")
+  
+
+def cleanse_data(df: pd.DataFrame):
+    keep_columns = [
+        'longName',
+        'symbol',
+        'exchange',   
+        'trailingAnnualDividendYield',
+        'dividendYield',
+        'region',
+        'currency',
+        'financialCurrency',
+        'marketCap',
+        'averageDailyVolume3Month',
+        'dividendDate',
+        'sharesOutstanding',	
+        'impliedSharesOutstanding',
+    ]
+    df = df.reindex(columns=keep_columns)
+    return df
+
+

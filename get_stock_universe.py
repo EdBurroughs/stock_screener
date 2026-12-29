@@ -13,7 +13,7 @@ def get_stock_universe():
 
 
 
-def run_initial_query(min_ttm_gross_margin = 60, min_ttm_int_cover=15, min_avg_vol = 10_000):
+def run_initial_query(min_ttm_gross_margin = 60, min_ttm_int_cover=15, min_avg_vol = 100_000):
     
     print(f"Screening stocks: \n min_gross_margin: {min_ttm_gross_margin} \n min_interest_cover: {min_ttm_int_cover} \n min_avg_volume: {min_avg_vol} \n min_rotc: {MIN_ROTC_PREFILTER} \n min_ebitda_margin: {MIN_EBITDA_MARGIN_PREFILTER}")
   
@@ -29,6 +29,8 @@ def run_initial_query(min_ttm_gross_margin = 60, min_ttm_int_cover=15, min_avg_v
     results = []
     for region in ["us", "gb", "de", "fr", "nl", "ch"]:
         query = EquityQuery("and",[*filters,EquityQuery('eq',["region",region])])
+        query_dict = query.to_dict()
+        print(query_dict)
         offset= 0
         while True:
             page = screen(query,offset=offset,size=250)
