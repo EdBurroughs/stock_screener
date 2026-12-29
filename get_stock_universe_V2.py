@@ -19,7 +19,6 @@ def get_stock_universe_V2():
     print('Scanning for stocks with:')
     print(json.dumps(filters))
 
-
     min_volume = EquityQuery('gte',['avgdailyvol3m', 50_000])
     initial_filter = run_equity_query([min_volume] + [EquityQuery('gte',[f,t]) for f,t in filters.items()])
 
@@ -44,14 +43,12 @@ def get_stock_universe_V2():
         #symbols that are in everyone but do not have a value for the currently excluded filter
         #hence we know that the query fails to provide a value for that filter
         missing = everyone[~everyone['symbol'].isin(has_known_val)]
-
+        missing = cleanse_data(missing)
         missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
 
     df = cleanse_data(initial_filter)
     date_time = datetime.datetime.now()
-
-    df.to_csv(DATA/f"stock_universe_{date_time.strftime("%c")}_.csv", index=False)
-
+    df.to_csv(DATA/f"stock_universe_{date_time.strftime("%c")}.csv", index=False)
 
 def run_equity_query(query_list: list):
     query = EquityQuery('and', query_list)
