@@ -12,7 +12,6 @@ def get_stock_universe():
     df.to_csv('./company_data/stock_universe.csv')
 
 
-
 def run_initial_query(min_ttm_gross_margin = 60, min_ttm_int_cover=15, min_avg_vol = 100_000):
     
     print(f"Screening stocks: \n min_gross_margin: {min_ttm_gross_margin} \n min_interest_cover: {min_ttm_int_cover} \n min_avg_volume: {min_avg_vol} \n min_rotc: {MIN_ROTC_PREFILTER} \n min_ebitda_margin: {MIN_EBITDA_MARGIN_PREFILTER}")
@@ -51,8 +50,6 @@ def cleanse_data(df: pd.DataFrame):
         'longName',
         'symbol',
         'exchange',   
-        'trailingAnnualDividendYield',
-        'dividendYield',
         'region',
         'currency',
         'financialCurrency',
@@ -64,6 +61,9 @@ def cleanse_data(df: pd.DataFrame):
         'search_region'	
     ]
     df = df.reindex(columns=keep_columns)
+    #prefer exchanges where currecies match reporting currency
+    df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
+    df = df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False]).drop_duplicates('longName')
     return df
 
 

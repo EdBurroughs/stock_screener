@@ -3,6 +3,7 @@ import pandas as pd
 from pathlib import Path
 import time
 import json
+from datetime import date
 
 def get_stock_universe_V2():
    
@@ -12,8 +13,8 @@ def get_stock_universe_V2():
     filters = {
     "grossprofitmargin.lasttwelvemonths": 60,
     "ebitinterestexpense.lasttwelvemonths": 15,
-    "returnontotalcapital.lasttwelvemonths": 15,
-    "ebitdamargin.lasttwelvemonths": 15,
+    "returnontotalcapital.lasttwelvemonths": 20, #inital proxy for ROCE
+    "ebitdamargin.lasttwelvemonths": 20, #initial proxy for Operating profit margin
     }
     print('Scanning for stocks with:')
     print(json.dumps(filters))
@@ -47,7 +48,8 @@ def get_stock_universe_V2():
         missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
 
     df = cleanse_data(initial_filter)
-    df.to_csv(DATA/'stock_universe.csv', index=False)
+   
+    df.to_csv(DATA/f"stock_universe_{date.today()}.csv", index=False)
 
 
 def run_equity_query(query_list: list):
@@ -65,7 +67,7 @@ def run_equity_query(query_list: list):
 
     if not results:
         return pd.DataFrame(columns=['symbol']) #avoiding key error if no matches
-    return pd.DataFrame(results).drop_duplicates("symbol")
+    return pd.DataFrame(results)
   
 
 def cleanse_data(df: pd.DataFrame):
@@ -73,18 +75,16 @@ def cleanse_data(df: pd.DataFrame):
         'longName',
         'symbol',
         'exchange',   
-        'trailingAnnualDividendYield',
-        'dividendYield',
         'region',
         'currency',
         'financialCurrency',
-        'marketCap',
-        'averageDailyVolume3Month',
-        'dividendDate',
-        'sharesOutstanding',	
-        'impliedSharesOutstanding',
+        'averageDailyVolume3Month'
+
     ]
     df = df.reindex(columns=keep_columns)
+    #prefer exchanges where currecies match reporting currency
+    df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
+    df = df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False]).drop_duplicates('longName')
     return df
 
 
