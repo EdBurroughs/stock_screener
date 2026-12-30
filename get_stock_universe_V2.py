@@ -5,50 +5,42 @@ import time
 import json
 import datetime
 
-def get_stock_universe_V2():
+def get_stock_universe_V2(check_missing: bool=False):
    
     DATA = Path('./company_data')
     DATA.mkdir(parents=True, exist_ok=True)
 
     filters = {
-    "grossprofitmargin.lasttwelvemonths": 50,
-    "ebitinterestexpense.lasttwelvemonths": 15,
-    "returnontotalcapital.lasttwelvemonths": 10, #inital proxy for ROCE
-    "ebitdamargin.lasttwelvemonths": 10, #initial proxy for Operating profit margin
+    #core#
+    "grossprofitmargin.lasttwelvemonths": ('gte',50),
+    "ebitinterestexpense.lasttwelvemonths":('gte', 15),
+    "returnontotalcapital.lasttwelvemonths":('gte',10), #inital proxy for ROCE
+    "ebitdamargin.lasttwelvemonths":('gte',10), #initial proxy for Operating profit margin
+
+    #additional#
+    "totalrevenues1yrgrowth.lasttwelvemonths":('gte',-10), #not shrinking fast
+    "netdebtebitda.lasttwelvemonths": ('lte',4), #not heavily indebted
+    "netincomemargin.lasttwelvemonths": ('gt',0), #profitable
+    "leveredfreecashflow.lasttwelvemonths":('gt',0) # not burning cash
+
     }
-    print('Scanning for stocks with:')
-    print(json.dumps(filters))
 
-    min_volume = EquityQuery('gte',['avgdailyvol3m', 50_000])
-    initial_filter = run_equity_query([min_volume] + [EquityQuery('gte',[f,t]) for f,t in filters.items()])
+    print('Scanning for stocks with:','\n')
+    print(filters, '\n')
 
-    print(f"{len(initial_filter.index)} passed initial screening")
-    print('Testing for missing valuation metrics ')
-    
-    for field, threshold in filters.items():
-        others = [EquityQuery('gte',[f,t]) for f,t in filters.items() if f !=field]
+    min_volume = EquityQuery('gte',['avgdailyvol3m', 100_000])
+    initial_filter = run_equity_query([min_volume] + [EquityQuery(op, [f,t]) for f, (op,t) in filters.items()])
 
-        #stocks that pass INCLUDING all filters
-        passed = initial_filter
-   
-        #stocks that pass all EXCEPT the current filter
-        everyone = run_equity_query(others + [min_volume])
+    print(f"{len(initial_filter.index)} symbols passed initial screening")
 
-        #stocks that fail INCLUDING the current filter
-        failed = run_equity_query(others + [min_volume] + [EquityQuery("lt", [field, threshold])])
-        
-        #sybols with a known value for the currently excluded filter
-        has_known_val = set(passed['symbol']) | set(failed['symbol'])
-
-        #symbols that are in everyone but do not have a value for the currently excluded filter
-        #hence we know that the query fails to provide a value for that filter
-        missing = everyone[~everyone['symbol'].isin(has_known_val)]
-        missing = cleanse_data(missing)
-        missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
+    if check_missing: check_missing_fields(initial_filter,filters,min_volume)
 
     df = cleanse_data(initial_filter)
+    print(f"{len(df)} Companies in universe after de-duplication...\n")
     date_time = datetime.datetime.now()
     df.to_csv(DATA/f"stock_universe_{date_time.strftime("%c")}.csv", index=False)
+    print(f"Universe data saved in {DATA}/...")
+
 
 def run_equity_query(query_list: list):
     query = EquityQuery('and', query_list)
@@ -66,9 +58,36 @@ def run_equity_query(query_list: list):
     if not results:
         return pd.DataFrame(columns=['symbol']) #avoiding key error if no matches
     return pd.DataFrame(results)
-  
+
+def check_missing_fields(initial_filter, filters, min_vol):
+        
+    for field, (op, threshold) in filters.items():
+        print(f"Testing for missing valuation metric: {field}")
+        others = [EquityQuery(op ,[f,t]) for f, (op,t) in filters.items() if f !=field]
+
+        #stocks that pass INCLUDING all filters
+        passed = initial_filter
+    
+        #stocks that pass all EXCEPT the current filter
+        everyone = run_equity_query(others + [min_vol])
+
+        #stocks that fail INCLUDING the current filter
+        opposite = {"gte": "lt", "gt": "lte", "lte": "gt"}
+        failed = run_equity_query(others + [min_vol] + [EquityQuery(opposite[op], [field, threshold])])
+            
+        #sybols with a known value for the currently excluded filter
+        has_known_val = set(passed['symbol']) | set(failed['symbol'])
+
+        #symbols that are in everyone but do not have a value for the currently excluded filter
+        #hence we know that the query fails to provide a value for that filter
+        missing = everyone[~everyone['symbol'].isin(has_known_val)]
+        missing = cleanse_data(missing)
+        print(f"{len(missing)} companies do not have {field} data...\n")
+        missing.to_csv(f"./company_data/missing_value_for_{field}.csv", index=False)
+
 
 def cleanse_data(df: pd.DataFrame):
+    print('Removing duplicate symbols...')
     keep_columns = [
         'longName',
         'shortName',
