@@ -4,9 +4,7 @@ from defs import COMPANY_DATA_FOLDER
 from utils import get_symbol_list, load_company
 import calc_fundamental_ratios as calc
 
-universe = get_symbol_list(COMPANY_DATA_FOLDER)
-
-def calculate_fundamental_ratios_longform(universe:pd.Series):
+def apply_fundamental_ratios_longform(universe:pd.Series):
     rows = []
     for symbol in universe:
         print(f"Calculating company quality screen for {symbol}")
@@ -48,9 +46,6 @@ def calculate_fundamental_ratios_longform(universe:pd.Series):
 
     result = pd.DataFrame(rows)
     result.to_csv(f"{COMPANY_DATA_FOLDER}/longform_ratios_{date.today()}.csv", index =False)
-
-
-calculate_fundamental_ratios_longform(universe)
 
 
 

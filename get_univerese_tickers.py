@@ -10,7 +10,7 @@ def download_universe_ticker_data(symbol_list: pandas.Series):
     for symbol in symbol_list:
         folder = pathlib.Path(COMPANY_DATA_FOLDER)/symbol
         if not is_data_stale(folder):
-            print(f"Data for {folder} is up to date")
+            print(f"Data for {symbol} is up to date")
             continue
         try:
             save_financial_data(symbol)
@@ -20,8 +20,8 @@ def download_universe_ticker_data(symbol_list: pandas.Series):
         except Exception as e:
             print(f"{symbol}:{e}")
 
+        #add random sleep to avoid rate limits
         time.sleep(random.uniform(1,3))
-
 
 def is_data_stale(data_folder: pathlib.Path):
     flag = data_folder/'done'
@@ -33,7 +33,6 @@ def is_data_stale(data_folder: pathlib.Path):
     #if the flag exists is it older than the allowed maximum?
     last_date = flag.read_text().strip()
     return (date.today() - date.fromisoformat(last_date)).days > MAX_DATA_AGE
-    
                                 
 symbols = get_symbol_list(COMPANY_DATA_FOLDER)
 download_universe_ticker_data(symbols)
