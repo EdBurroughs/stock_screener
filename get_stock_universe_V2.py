@@ -11,10 +11,10 @@ def get_stock_universe_V2():
     DATA.mkdir(parents=True, exist_ok=True)
 
     filters = {
-    "grossprofitmargin.lasttwelvemonths": 60,
+    "grossprofitmargin.lasttwelvemonths": 50,
     "ebitinterestexpense.lasttwelvemonths": 15,
-    "returnontotalcapital.lasttwelvemonths": 20, #inital proxy for ROCE
-    "ebitdamargin.lasttwelvemonths": 20, #initial proxy for Operating profit margin
+    "returnontotalcapital.lasttwelvemonths": 10, #inital proxy for ROCE
+    "ebitdamargin.lasttwelvemonths": 10, #initial proxy for Operating profit margin
     }
     print('Scanning for stocks with:')
     print(json.dumps(filters))
@@ -80,7 +80,7 @@ def cleanse_data(df: pd.DataFrame):
         'averageDailyVolume3Month'
     ]
     df = df.reindex(columns=keep_columns)
-    #prefer exchanges where currecies match reporting currency
+    #prefer exchanges where currencies match reporting currency
     df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
     df['name_key'] = (df['longName'].replace('',pd.NA)
                       .fillna(df['shortName'])

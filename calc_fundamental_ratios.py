@@ -1,6 +1,5 @@
 import pandas as pd
 
-
 '''
 Free cash flow (FCF) is the cash a business has left over after paying for its day-to-day operations and maintaining or expanding its physical assets (capital expenditures). 
 In plain terms, it's the discretionary cash pile a company can use to pay down debt, fund dividends, buy back shares, or invest in new opportunities.
@@ -25,7 +24,6 @@ def fcf_yield(income:pd.DataFrame,cashflow:pd.DataFrame, close_price_hist:pd.Ser
 
     return fcf_yield_pc
 
-
 '''
 ROCE:
 The formula for return on capital employed (ROCE) is ROCE = EBIT ÷ Capital Employed
@@ -43,7 +41,7 @@ If a business has an operating profit of £300,000, equity of £1,000,000, and n
 
 def roce(income:pd.DataFrame, bs: pd.DataFrame):
 
-    capital = bs.loc['Total Assets'] = bs.loc['Current Liabilities']
+    capital = bs.loc['Total Assets'] - bs.loc['Current Liabilities']
     #excluding -ve capital and loss making years
     return (income.loc['EBIT']/capital.where(capital>0)).dropna().sort_index()
 
@@ -80,3 +78,7 @@ def interest_cover(income):
         return pd.Series(dtype=float)
     interest = income.loc["Interest Expense"]
     return (income.loc["EBIT"] / interest.where(interest > 0))
+
+def revenue_growth(income):
+    rev = income.loc["Total Revenue"].dropna().sort_index()
+    return rev.pct_change().dropna()
