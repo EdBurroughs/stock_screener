@@ -2,5 +2,6 @@
 __pycache__/
 company_data/
 .agents/
+app_data/
 
 *.ipynb
