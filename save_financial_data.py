@@ -31,7 +31,8 @@ def save_financial_data(ticker:str,period='6y',interval='1d'):
 
     for name, df in data_frames.items():
         df.to_csv(file_path/f"{name}.csv")
-    
+
+    #add 'done' flag: this is checked in get_universe_tickers to see if data is stale
     (file_path/'done').write_text(date.today().isoformat())
     print(f"Company data and price history saved for {ticker.upper()}")
 

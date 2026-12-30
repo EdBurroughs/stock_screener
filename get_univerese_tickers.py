@@ -3,7 +3,7 @@ from datetime import date
 from yfinance.exceptions import YFRateLimitError
 from defs import COMPANY_DATA_FOLDER ,MAX_DATA_AGE
 from save_financial_data import save_financial_data
-
+from utils import get_symbol_list
 
 def download_universe_ticker_data(symbol_list: pandas.Series):
 
@@ -22,16 +22,6 @@ def download_universe_ticker_data(symbol_list: pandas.Series):
 
         time.sleep(random.uniform(1,3))
 
-
-def get_symbol_list(data_folder:str):
-    universe = glob.glob(data_folder + '/stock_universe_*.csv')
-
-    if len(universe) != 1:
-        raise FileNotFoundError(f"Cannot find a unique stock universe file in {data_folder}")
-
-    df = pandas.read_csv(universe[0])
-    symbols = df['symbol']
-    return symbols
 
 def is_data_stale(data_folder: pathlib.Path):
     flag = data_folder/'done'
