@@ -1,16 +1,17 @@
 import pandas as pd
-from datetime import date
-from defs import COMPANY_DATA_FOLDER
+from datetime import date, datetime
+import defs
 from utils import get_symbol_list, load_company
 import calc_fundamental_ratios as calc
 
-def apply_fundamental_ratios_longform(universe:pd.Series):
+def apply_fundamental_ratios_longform():
+    symbol_list = get_symbol_list(defs.APP_DATA)
     rows = []
-    for symbol in universe:
+    for symbol in symbol_list:
         print(f"Calculating company quality screen for {symbol}")
 
         try:
-            data = load_company(COMPANY_DATA_FOLDER, symbol) #get data in dict
+            data = load_company(defs.COMPANY_DATA, symbol) #get data in dict
             income = data['income']
             cashflow = data['cashflow']
             bs = data['bs']
@@ -45,7 +46,8 @@ def apply_fundamental_ratios_longform(universe:pd.Series):
             print(f"{symbol}: {repr(e)}")
 
     result = pd.DataFrame(rows)
-    result.to_csv(f"{COMPANY_DATA_FOLDER}/longform_ratios_{date.today()}.csv", index =False)
+    time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
+    result.to_csv(f"{defs.APP_DATA}/longform_ratios_{time_stamp}.csv", index =False)
 
 
 

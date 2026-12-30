@@ -2,12 +2,12 @@ from yfinance import EquityQuery, screen
 import pandas as pd
 from pathlib import Path
 import time
-import json
-import datetime
+from datetime import datetime
+import defs
 
 def get_stock_universe_V2(check_missing: bool=False):
-   
-    DATA = Path('./company_data')
+
+    DATA = Path(defs.APP_DATA)
     DATA.mkdir(parents=True, exist_ok=True)
 
     filters = {
@@ -37,8 +37,8 @@ def get_stock_universe_V2(check_missing: bool=False):
 
     df = cleanse_data(initial_filter)
     print(f"{len(df)} Companies in universe after de-duplication...\n")
-    date_time = datetime.datetime.now()
-    df.to_csv(DATA/f"stock_universe_{date_time.strftime("%c")}.csv", index=False)
+    time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
+    df.to_csv(DATA/f"stock_universe_{time_stamp}.csv", index=False)
     print(f"Universe data saved in {DATA}/...")
 
 
@@ -92,8 +92,7 @@ def cleanse_data(df: pd.DataFrame):
         'longName',
         'shortName',
         'symbol',
-        'exchange',   
-        'region',
+        'fullExchangeName',   
         'currency',
         'financialCurrency',
         'averageDailyVolume3Month'
@@ -113,5 +112,3 @@ def cleanse_data(df: pd.DataFrame):
           .drop(columns='name_key')
     )
     return df
-
-

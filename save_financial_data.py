@@ -2,13 +2,13 @@ import yfinance as yf
 from pathlib import Path
 import json
 from datetime import date
-from defs import COMPANY_DATA_FOLDER
+import defs
 
 def save_financial_data(ticker:str,period='6y',interval='1d'):
     ticker_obj = yf.Ticker(ticker)
 
     #create a folder:
-    file_path = Path(COMPANY_DATA_FOLDER)/f"{ticker.upper()}"
+    file_path = Path(defs.COMPANY_DATA)/f"{ticker.upper()}"
     file_path.mkdir(parents=True, exist_ok=True)
 
     (file_path/'info.json').write_text(json.dumps(ticker_obj.info, default=str), encoding='utf-8')
