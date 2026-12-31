@@ -22,7 +22,6 @@ def get_stock_universe_V2(check_missing: bool=False):
     "netdebtebitda.lasttwelvemonths": ('lte',4), #not heavily indebted
     "netincomemargin.lasttwelvemonths": ('gt',0), #profitable
     "leveredfreecashflow.lasttwelvemonths":('gt',0) # not burning cash
-
     }
 
     print('Scanning for stocks with:','\n')
@@ -98,17 +97,19 @@ def cleanse_data(df: pd.DataFrame):
         'averageDailyVolume3Month'
     ]
     df = df.reindex(columns=keep_columns)
+
     #prefer exchanges where currencies match reporting currency
     df['mismatch'] = (df['currency'].str.upper() != df['financialCurrency'].str.upper())
-    df['name_key'] = (df['longName'].replace('',pd.NA)
+
+    df['name'] = (df['longName'].replace('',pd.NA)
                       .fillna(df['shortName'])
                       .fillna(df['symbol']))
     
-    #lowecase and strip so that alternate listings dont pass through
-    df['name_key'] = df['name_key'].str.lower().str.strip()
+    #lowercase and strip so that alternate listings dont pass through
+    df['name'] = df['name'].str.lower().str.strip()
 
     df = (df.sort_values(['mismatch', 'averageDailyVolume3Month'], ascending=[True, False])
-          .drop_duplicates('name_key')
-          .drop(columns='name_key')
+          .drop_duplicates('name')
+          .drop(columns=['longName', 'shortName'])
     )
     return df
