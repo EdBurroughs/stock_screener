@@ -1,13 +1,18 @@
 import pandas as pd
-from datetime import date, datetime
+from datetime import datetime
 import defs
-from utils import get_symbol_list, load_company
+from utils.load_company import load_company
+
+from utils.is_data_stale import is_data_stale
 import calc_fundamental_ratios as calc
 
 def apply_fundamental_ratios_longform():
-    symbol_list = get_symbol_list(defs.APP_DATA)
+
+    if is_data_stale(defs.LONGFORM_RATIOS):
+        return print('Ratio Calculations are up to date')
+
     rows = []
-    for symbol in symbol_list:
+    for symbol in sorted(defs.COMPANY_DATA.iterdir()):
         print(f"Calculating company quality screen for {symbol}")
 
         try:
