@@ -1,20 +1,21 @@
 import pandas as pd
+from glob import glob
+
 import defs
 from utils.load_company import load_company
+from utils.get_symbol_list import get_symbol_list
 
 from utils.is_data_stale import is_data_stale
 import calc_fundamental_ratios as calc
 
 def apply_fundamental_ratios_longform():
 
-    if not is_data_stale(defs.LONGFORM_RATIOS, max_days=7):
-        return print('Ratio Calculations are up to date')
+    current = {s.upper() for s in get_symbol_list(defs.APP_DATA)}
 
     rows = []
-    for folder in sorted(defs.COMPANY_DATA.iterdir()):
-        symbol = folder.stem.removeprefix(defs.COMPANY_DATA)
+    for symbol in sorted(current):
+     
         print(f"Calculating company quality screen for {symbol}")
-
         try:
             data = load_company(defs.COMPANY_DATA, symbol) #get data in dict
             income = data['income']
@@ -53,7 +54,7 @@ def apply_fundamental_ratios_longform():
     result = pd.DataFrame(rows)
     result.to_csv(f"{defs.APP_DATA}/longform_ratios.csv", index =False)
 
-
+apply_fundamental_ratios_longform()
 
 
 

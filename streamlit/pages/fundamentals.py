@@ -8,14 +8,15 @@ from utils.get_latest_universe import latest_universe
 data = pd.read_csv(defs.LONGFORM_RATIOS, parse_dates=['period'])
 u = pd.read_csv(latest_universe(defs.APP_DATA))
 
-names = dict(zip(u['symbol'],u['name'])) #bring in the company names from universe file
+names = dict(zip(u['symbol'],u['name']))
 
 
 symbol_select = st.selectbox(
-    'Company', sorted(data['symbol'].unique()),
-    key = lambda s: names.get(s,s), # .get(key,default) key is symbol value is name
+    'Company',
+    sorted(data['symbol'].unique(), 
+    key=lambda s: names.get(s, s).lower()),
     format_func=lambda s: f"{names.get(s, s)} ({s})",
-    )
+)
 
 
 current = data[data["symbol"] == symbol_select]
@@ -33,13 +34,3 @@ for metric, group in current.groupby("metric"):
         )
     )
     st.altair_chart(chart)
-
-'''
-"year:O" is Altair shorthand for column_name:type. So year is just the name of the column, and O says how to treat it:
-
-Code	Type	Axis behaviour
-T	temporal	a continuous timeline, so it may label months
-O	ordinal	one slot per value, in order
-N	nominal	categories with no order
-Q	quantitative	a number line
-'''

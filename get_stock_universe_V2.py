@@ -18,10 +18,9 @@ def get_stock_universe_V2(check_missing: bool=False):
     "ebitdamargin.lasttwelvemonths":('gte',10), #initial proxy for Operating profit margin
 
     #additional#
-    "totalrevenues1yrgrowth.lasttwelvemonths":('gte',-10), #not shrinking fast
+    "totalrevenues1yrgrowth.lasttwelvemonths":('gte',0), #not shrinking
     "netdebtebitda.lasttwelvemonths": ('lte',4), #not heavily indebted
     "netincomemargin.lasttwelvemonths": ('gt',0), #profitable
-    "leveredfreecashflow.lasttwelvemonths":('gt',0) # not burning cash
     }
 
     print('Scanning for stocks with:','\n')
@@ -39,8 +38,9 @@ def get_stock_universe_V2(check_missing: bool=False):
 
     time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     df.to_csv(DATA/f"stock_universe_{time_stamp}.csv", index=False)
-    
     print(f"Universe data saved in {DATA}/...")
+
+    
 
 
 def run_equity_query(query_list: list):
