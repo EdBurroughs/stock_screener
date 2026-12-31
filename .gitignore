@@ -3,5 +3,7 @@ __pycache__/
 company_data/
 .agents/
 app_data/
+todo.txt
 
 *.ipynb
+*.png

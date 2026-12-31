@@ -36,8 +36,10 @@ def get_stock_universe_V2(check_missing: bool=False):
 
     df = cleanse_data(initial_filter)
     print(f"{len(df)} Companies in universe after de-duplication...\n")
+
     time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     df.to_csv(DATA/f"stock_universe_{time_stamp}.csv", index=False)
+    
     print(f"Universe data saved in {DATA}/...")
 
 
@@ -87,6 +89,7 @@ def check_missing_fields(initial_filter, filters, min_vol):
 
 def cleanse_data(df: pd.DataFrame):
     print('Removing duplicate symbols...')
+    
     keep_columns = [
         'longName',
         'shortName',

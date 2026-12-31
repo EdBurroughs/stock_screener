@@ -1,14 +1,27 @@
 import streamlit as st
 import pandas as pd
 import altair as alt
+import defs
 
-data = pd.read_csv('app_data/longform_ratios_2026-12-30_202317.csv', parse_dates=['period'])
-symbol_select = st.selectbox('Company', sorted(data['symbol'].unique()))
-company = data[data["symbol"] == symbol_select]
+from utils.get_latest_universe import latest_universe
 
-company['year'] = company['period'].dt.year #dt.year gets just the year out of the date
+data = pd.read_csv(defs.LONGFORM_RATIOS, parse_dates=['period'])
+u = pd.read_csv(latest_universe(defs.APP_DATA))
 
-for metric, group in company.groupby("metric"):
+names = dict(zip(u['symbol'],u['name'])) #bring in the company names from universe file
+
+
+symbol_select = st.selectbox(
+    'Company', sorted(data['symbol'].unique()),
+    key = lambda s: names.get(s,s), # .get(key,default) key is symbol value is name
+    format_func=lambda s: f"{names.get(s, s)} ({s})",
+    )
+
+
+current = data[data["symbol"] == symbol_select]
+current['year'] = current['period'].dt.year #dt.year gets just the year out of the date
+
+for metric, group in current.groupby("metric"):
     st.subheader(metric)
     chart =(
         alt.Chart(group)

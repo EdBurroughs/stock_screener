@@ -1,5 +1,4 @@
 import pandas as pd
-from datetime import datetime
 import defs
 from utils.load_company import load_company
 
@@ -8,11 +7,12 @@ import calc_fundamental_ratios as calc
 
 def apply_fundamental_ratios_longform():
 
-    if is_data_stale(defs.LONGFORM_RATIOS):
+    if not is_data_stale(defs.LONGFORM_RATIOS, max_days=7):
         return print('Ratio Calculations are up to date')
 
     rows = []
-    for symbol in sorted(defs.COMPANY_DATA.iterdir()):
+    for folder in sorted(defs.COMPANY_DATA.iterdir()):
+        symbol = folder.stem.removeprefix(defs.COMPANY_DATA)
         print(f"Calculating company quality screen for {symbol}")
 
         try:
@@ -51,8 +51,7 @@ def apply_fundamental_ratios_longform():
             print(f"{symbol}: {repr(e)}")
 
     result = pd.DataFrame(rows)
-    time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
-    result.to_csv(f"{defs.APP_DATA}/longform_ratios_{time_stamp}.csv", index =False)
+    result.to_csv(f"{defs.APP_DATA}/longform_ratios.csv", index =False)
 
 
 
