@@ -13,7 +13,7 @@ def save_financial_data(ticker:str,period='6y',interval='1d'):
 
     (file_path/'info.json').write_text(json.dumps(ticker_obj.info, default=str), encoding='utf-8')
 
-    price_data = ticker_obj.history(period=period,interval=interval, auto_adjust = False)
+    price_data = ticker_obj.history(period=period,interval=interval, auto_adjust = False,repair=True)
     #strip out timezone info
     price_data.index = price_data.index.tz_localize(None)
     price_data.to_csv(file_path/'hist.csv')
