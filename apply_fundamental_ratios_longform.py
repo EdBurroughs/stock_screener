@@ -4,8 +4,6 @@ from glob import glob
 import defs
 from utils.load_company import load_company
 from utils.get_symbol_list import get_symbol_list
-
-from utils.is_data_stale import is_data_stale
 import calc_fundamental_ratios as calc
 
 def apply_fundamental_ratios_longform():

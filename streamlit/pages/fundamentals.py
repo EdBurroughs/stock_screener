@@ -10,14 +10,12 @@ u = pd.read_csv(latest_universe(defs.APP_DATA))
 
 names = dict(zip(u['symbol'],u['name']))
 
-
 symbol_select = st.selectbox(
     'Company',
     sorted(data['symbol'].unique(), 
     key=lambda s: names.get(s, s).lower()),
     format_func=lambda s: f"{names.get(s, s)} ({s})",
 )
-
 
 current = data[data["symbol"] == symbol_select]
 current['year'] = current['period'].dt.year #dt.year gets just the year out of the date
