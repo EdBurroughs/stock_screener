@@ -52,9 +52,7 @@ def apply_fundamental_ratios_longform():
     result = pd.DataFrame(rows)
     result.to_csv(f"{defs.APP_DATA}/longform_ratios.csv", index =False)
 
-apply_fundamental_ratios_longform()
 
 
-
-
-
+if __name__ == "__main__":
+    apply_fundamental_ratios_longform()
