@@ -1,0 +1,8 @@
+filter,operation,threshold
+gross profit margin,gte,50
+ebit interest expense,gte,15
+return on total capital,gte,10
+ebitda margin,gte,10
+total revenues 1yr growth,gte,0
+net income margin,gte,0
+net debt ebitda,lte,4

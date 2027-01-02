@@ -5,28 +5,18 @@ import time
 from datetime import datetime
 import defs
 
-def get_stock_universe_V2(check_missing: bool=False):
+def get_stock_universe_V2(filters_csv_path,check_missing: bool=False):
 
     DATA = Path(defs.APP_DATA)
     DATA.mkdir(parents=True, exist_ok=True)
 
-    filters = {
-    #core#
-    "grossprofitmargin.lasttwelvemonths": ('gte',50),
-    "ebitinterestexpense.lasttwelvemonths":('gte', 15),
-    "returnontotalcapital.lasttwelvemonths":('gte',10), #inital proxy for ROCE
-    "ebitdamargin.lasttwelvemonths":('gte',10), #initial proxy for Operating profit margin
-
-    #additional#
-    "totalrevenues1yrgrowth.lasttwelvemonths":('gte',0), #not shrinking
-    "netdebtebitda.lasttwelvemonths": ('lte',4), #not heavily indebted
-    "netincomemargin.lasttwelvemonths": ('gt',0), #profitable
-    }
+    filters = pd.read_csv(filters_csv_path,index_col=0).T.to_dict()
+    filters = {f.replace(' ','') +'.lasttwelvemonths' : tuple(t.values()) for f,t in filters.items()}
 
     print('Scanning for stocks with:','\n')
     print(filters, '\n')
 
-    min_volume = EquityQuery('gte',['avgdailyvol3m', 100_000])
+    min_volume = EquityQuery('gte',['avgdailyvol3m', 200_000])
     initial_filter = run_equity_query([min_volume] + [EquityQuery(op, [f,t]) for f, (op,t) in filters.items()])
 
     print(f"{len(initial_filter.index)} symbols passed initial screening")
@@ -39,8 +29,6 @@ def get_stock_universe_V2(check_missing: bool=False):
     time_stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     df.to_csv(DATA/f"stock_universe_{time_stamp}.csv", index=False)
     print(f"Universe data saved in {DATA}/...")
-
-    
 
 
 def run_equity_query(query_list: list):
@@ -60,11 +48,12 @@ def run_equity_query(query_list: list):
         return pd.DataFrame(columns=['symbol']) #avoiding key error if no matches
     return pd.DataFrame(results)
 
+
 def check_missing_fields(initial_filter, filters, min_vol):
         
     for field, (op, threshold) in filters.items():
         print(f"Testing for missing valuation metric: {field}")
-        others = [EquityQuery(op ,[f,t]) for f, (op,t) in filters.items() if f !=field]
+        others = [EquityQuery(op ,[f,t]) for f, [op,t] in filters.items() if f !=field]
 
         #stocks that pass INCLUDING all filters
         passed = initial_filter
@@ -116,3 +105,7 @@ def cleanse_data(df: pd.DataFrame):
           .drop(columns=['longName', 'shortName'])
     )
     return df
+
+
+if __name__ == "__main__":
+    get_stock_universe_V2(defs.FILTERS, check_missing=False)

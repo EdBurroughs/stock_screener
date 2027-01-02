@@ -1,0 +1,605 @@
+symbol,fullExchangeName,currency,financialCurrency,averageDailyVolume3Month,mismatch,name
+NVDA,NasdaqGS,USD,USD,236063022,False,nvidia corporation
+DMAS.JK,Jakarta,IDR,IDR,136683111,False,pt puradelta lestari tbk
+HDFGS.IS,Istanbul,TRY,TRY,126844504,False,hedef girisim sermayesi yatirim ortakligi a.s.
+285A.T,Tokyo,JPY,JPY,117575856,False,kioxia holdings corporation
+SNDK,NasdaqGS,USD,USD,96099546,False,sandisk corporation
+002602.SZ,Shenzhen,CNY,CNY,87929593,False,"zhejiang century huatong group co.,ltd"
+2344.TW,Taiwan,TWD,TWD,66049904,False,winbond electronics corporation
+PETR4.SA,São Paulo,BRL,BRL,52938505,False,petróleo brasileiro s.a. - petrobras
+300394.SZ,Shenzhen,CNY,CNY,50574838,False,"suzhou tfc optical communication co., ltd."
+600988.SS,Shanghai,CNY,CNY,48640827,False,chifeng jilong gold mining group limited
+002558.SZ,Shenzhen,CNY,CNY,47940682,False,"giant network group co., ltd."
+002414.SZ,Shenzhen,CNY,CNY,45884390,False,"wuhan guide infrared co., ltd."
+000792.SZ,Shenzhen,CNY,CNY,45661987,False,"qinghai salt lake industry co.,ltd"
+600938.SS,Shanghai,CNY,CNY,45139469,False,cnooc limited
+2408.TW,Taiwan,TWD,TWD,44623224,False,nanya technology corporation
+ICUGS.IS,Istanbul,TRY,TRY,43279383,False,icu girisim sermayesi yatirim ortakligi a.s.
+NFLX,NasdaqGS,USD,USD,40771420,False,"netflix, inc."
+002517.SZ,Shenzhen,CNY,CNY,39143870,False,"kingnet network co., ltd."
+2337.TW,Taiwan,TWD,TWD,36029669,False,"macronix international co., ltd."
+GOOGL,NasdaqGS,USD,USD,34362964,False,alphabet inc.
+MU,NasdaqGS,USD,USD,33398693,False,"micron technology, inc."
+HL,NYSE,USD,USD,33121729,False,hecla mining company
+2330.TW,Taiwan,TWD,TWD,32620148,False,taiwan semiconductor manufacturing company limited
+603986.SS,Shanghai,CNY,CNY,31701634,False,gigadevice semiconductor inc.
+300223.SZ,Shenzhen,CNY,CNY,31238755,False,"ingenic semiconductor co., ltd."
+688008.SS,Shanghai,CNY,CNY,31160047,False,"montage technology co., ltd."
+AVGO,NasdaqGS,USD,USD,28614291,False,broadcom inc.
+MSFT,NasdaqGS,USD,USD,25374450,False,microsoft corporation
+002222.SZ,Shenzhen,CNY,CNY,24475800,False,castech inc.
+BTG,NYSE American,USD,USD,23315882,False,b2gold corp.
+EMAAR.AE,Dubai,AED,AED,23044162,False,emaar properties pjsc
+300604.SZ,Shenzhen,CNY,CNY,22365733,False,"hangzhou changchuan technology co.,ltd"
+PLTR,NasdaqGS,USD,USD,22150598,False,palantir technologies inc.
+688110.SS,Shanghai,CNY,CNY,21395113,False,"dosilicon co., ltd."
+CUPID.NS,NSE,INR,INR,20159556,False,cupid limited
+600338.SS,Shanghai,CNY,CNY,19919527,False,"xizang zhufeng resources co., ltd."
+6857.T,Tokyo,JPY,JPY,19420368,False,advantest corporation
+005930.KS,KSE,KRW,KRW,17939251,False,"samsung electronics co., ltd."
+META,NasdaqGS,USD,USD,17680458,False,"meta platforms, inc."
+TTD,NasdaqGM,USD,USD,17469683,False,"the trade desk, inc."
+0340.HK,HKSE,HKD,HKD,17081506,False,tongguan gold group limited
+603256.SS,Shanghai,CNY,CNY,16328020,False,"grace fabric technology co.,ltd."
+301536.SZ,Shenzhen,CNY,CNY,15285677,False,sigmastar technology ltd.
+000893.SZ,Shenzhen,CNY,CNY,14025598,False,"asia-potash international investment (guangzhou)co.,ltd."
+002270.SZ,Shenzhen,CNY,CNY,12986861,False,"huaming power equipment co.,ltd"
+AG,NYSE,USD,USD,12929227,False,first majestic silver corp.
+SHUKRAMED.NS,NSE,INR,INR,12832143,False,shukra medtech limited
+600285.SS,Shanghai,CNY,CNY,12710627,False,"henan lingrui pharmaceutical co., ltd."
+8136.T,Tokyo,JPY,JPY,12618671,False,"sanrio company, ltd."
+300765.SZ,Shenzhen,CNY,CNY,12609543,False,"cspc innovation pharmaceutical co., ltd."
+603998.SS,Shanghai,CNY,CNY,12377092,False,"hunan fangsheng pharmaceutical co., ltd."
+LRCX,NasdaqGS,USD,USD,12218535,False,lam research corporation
+KLAC,NasdaqGS,USD,USD,12161250,False,kla corporation
+002192.SZ,Shenzhen,CNY,CNY,12023867,False,"youngy co., ltd."
+300181.SZ,Shenzhen,CNY,CNY,11869814,False,"zhejiang jolly pharmaceutical co.,ltd"
+300622.SZ,Shenzhen,CNY,CNY,11462706,False,"doctorglasses chain co.,ltd."
+3006.TW,Taiwan,TWD,TWD,11300523,False,elite semiconductor microelectronics technology inc.
+CLEO.JK,Jakarta,IDR,IDR,11132586,False,pt sariguna primatirta tbk
+001337.SZ,Shenzhen,CNY,CNY,11061858,False,"sichuan gold co., ltd."
+ESCOM.IS,Istanbul,TRY,TRY,10795520,False,escort teknoloji yatirim a.s.
+688256.SS,Shanghai,CNY,CNY,10579103,False,cambricon technologies corporation limited
+688002.SS,Shanghai,CNY,CNY,10399459,False,"raytron technology co.,ltd."
+601869.SS,Shanghai,CNY,CNY,10327682,False,yangtze optical fibre and cable joint stock limited company
+MNST,NasdaqGS,USD,USD,10259706,False,monster beverage corporation
+688815.SS,Shanghai,CNY,CNY,10230103,False,"xphor co., ltd."
+300628.SZ,Shenzhen,CNY,CNY,9752948,False,"yealink network technology co., ltd."
+002315.SZ,Shenzhen,CNY,CNY,9611885,False,"focus technology co., ltd."
+B,NYSE,USD,USD,9480575,False,barrick mining corporation
+300529.SZ,Shenzhen,CNY,CNY,9449036,False,"jafron biomedical co.,ltd."
+PG,NYSE,USD,USD,9417133,False,the procter & gamble company
+300760.SZ,Shenzhen,CNY,CNY,9035514,False,"shenzhen mindray bio-medical electronics co., ltd."
+CXSE3.SA,São Paulo,BRL,BRL,8592959,False,caixa seguridade participações s.a.
+KGC,NYSE,USD,USD,8138108,False,kinross gold corporation
+300685.SZ,Shenzhen,CNY,CNY,8084017,False,"amoy diagnostics co., ltd."
+003010.SZ,Shenzhen,CNY,CNY,8073432,False,"guangzhou ruoyuchen technology co.,ltd."
+300049.SZ,Shenzhen,CNY,CNY,7875013,False,"inner mongolia furui medical science co., ltd."
+ANJALILAB.NS,NSE,INR,INR,7752416,False,anjali labtech limited
+TXN,NasdaqGS,USD,USD,7748964,False,texas instruments incorporated
+WDC,NasdaqGS,USD,USD,7671461,False,western digital corporation
+DKFT.JK,Jakarta,IDR,IDR,7656095,False,pt central omega resources tbk
+COALINDIA.NS,NSE,INR,INR,7644494,False,coal india limited
+JNJ,NYSE,USD,USD,7644212,False,johnson & johnson
+688845.SS,Shanghai,CNY,CNY,7606523,False,"atekon technology co.,ltd"
+ANET,NYSE,USD,USD,7566727,False,"arista networks, inc."
+2222.SR,Saudi,SAR,SAR,7539800,False,saudi arabian oil company
+BBSE3.SA,São Paulo,BRL,BRL,7067161,False,bb seguridade participações s.a.
+688498.SS,Shanghai,CNY,CNY,7004785,False,"yuanjie semiconductor technology co., ltd."
+000423.SZ,Shenzhen,CNY,CNY,6834931,False,"dong-e-e-jiao co., ltd."
+300832.SZ,Shenzhen,CNY,CNY,6798203,False,"shenzhen new industries biomedical engineering co., ltd."
+300573.SZ,Shenzhen,CNY,CNY,6511375,False,"shenyang xingqi pharmaceutical co.,ltd."
+NEM,NYSE,USD,USD,6506687,False,newmont corporation
+V,NYSE,USD,USD,6475754,False,visa inc.
+688019.SS,Shanghai,CNY,CNY,6364910,False,"anji microelectronics technology (shanghai) co., ltd."
+EMAARDEV.AE,Dubai,AED,AED,6317507,False,emaar development pjsc
+4503.T,Tokyo,JPY,JPY,6270196,False,astellas pharma inc.
+688578.SS,Shanghai,CNY,CNY,6153238,False,"shanghai allist pharmaceuticals co., ltd."
+0236.KL,Kuala Lumpur,MYR,MYR,5980457,False,ramssol group berhad
+603040.SS,Shanghai,CNY,CNY,5942663,False,"hangzhou xzb tech co., ltd"
+NATIONALUM.NS,NSE,INR,INR,5937412,False,national aluminium company limited
+688192.SS,Shanghai,CNY,CNY,5916778,False,"dizal (jiangsu) pharmaceutical co., ltd."
+BYMA.BA,Buenos Aires,ARS,ARS,5875050,False,bolsas y mercados argentinos s.a.
+ROL,NYSE,USD,USD,5754561,False,"rollins, inc."
+688336.SS,Shanghai,CNY,CNY,5737967,False,"sunshine guojian pharmaceutical (shanghai) co., ltd"
+FTNT,NasdaqGS,USD,USD,5674169,False,"fortinet, inc."
+688331.SS,Shanghai,CNY,CNY,5601353,False,"remegen co., ltd."
+7936.T,Tokyo,JPY,JPY,5409031,False,asics corporation
+SU.TO,Toronto,CAD,CAD,5393032,False,suncor energy inc.
+MIKA.JK,Jakarta,IDR,IDR,5282075,False,pt mitra keluarga karyasehat tbk
+HINDCOPPER.NS,NSE,INR,INR,5220904,False,hindustan copper limited
+301377.SZ,Shenzhen,CNY,CNY,5186719,False,"guangdong dtech technology co., ltd."
+CL,NYSE,USD,USD,5127896,False,colgate-palmolive company
+APP,NasdaqGS,USD,USD,5084467,False,applovin corporation
+DXCM,NasdaqGS,USD,USD,5073590,False,"dexcom, inc."
+FSM,NYSE,USD,USD,4950330,False,fortuna mining corp.
+NOVO-B.CO,Copenhagen,DKK,DKK,4949391,False,novo nordisk a/s
+WAF.AX,ASX,AUD,AUD,4938545,False,west african resources limited
+PAAS,NYSE,USD,USD,4905735,False,pan american silver corp.
+KALIND.BO,BSE,INR,INR,4841777,False,kalind limited
+STX,NasdaqGS,USD,USD,4787400,False,seagate technology holdings plc
+IAG,NYSE,USD,USD,4746169,False,iamgold corporation
+DHT,NYSE,USD,USD,4697887,False,"dht holdings, inc."
+ADBE,NasdaqGS,USD,USD,4579712,False,adobe inc.
+603605.SS,Shanghai,CNY,CNY,4569855,False,"proya cosmetics co.,ltd."
+7733.T,Tokyo,JPY,JPY,4513978,False,olympus corporation
+0097.KL,Kuala Lumpur,MYR,MYR,4497855,False,vitrox corporation berhad
+688266.SS,Shanghai,CNY,CNY,4362468,False,"suzhou zelgen biopharmaceuticals co., ltd."
+VBL.NS,NSE,INR,INR,4359611,False,varun beverages limited
+002653.SZ,Shenzhen,CNY,CNY,4317039,False,"haisco pharmaceutical group co., ltd."
+RRC,NYSE,USD,USD,4295669,False,range resources corporation
+ABNB,NasdaqGS,USD,USD,4267261,False,"airbnb, inc."
+300206.SZ,Shenzhen,CNY,CNY,4255049,False,"edan instruments, inc."
+NSE.BO,BSE,INR,INR,4241318,False,national stock exchange of ind
+688615.SS,Shanghai,CNY,CNY,4165451,False,"intsig information co., ltd."
+6098.T,Tokyo,JPY,JPY,4155926,False,"recruit holdings co., ltd."
+IEX.NS,NSE,INR,INR,4148798,False,indian energy exchange limited
+2451.TW,Taiwan,TWD,TWD,4113958,False,"transcend information, inc."
+EW,NYSE,USD,USD,4044230,False,edwards lifesciences corporation
+5286.KL,Kuala Lumpur,MYR,MYR,4004187,False,mi technovation berhad
+688353.SS,Shanghai,CNY,CNY,3902625,False,"jiangsu hsc new energy materials co.,ltd."
+603061.SS,Shanghai,CNY,CNY,3892345,False,"jht design co.,ltd."
+AGI,NYSE,USD,USD,3826290,False,alamos gold inc.
+BH.BK,Thailand,THB,THB,3814068,False,bumrungrad hospital public company limited
+BSE.NS,NSE,INR,INR,3761065,False,bse limited
+8932.TWO,Taipei Exchange,TWD,TWD,3744119,False,"wiselink co., ltd."
+8697.T,Tokyo,JPY,JPY,3722975,False,"japan exchange group, inc."
+DECK,NYSE,USD,USD,3717632,False,deckers outdoor corporation
+1709.HK,HKSE,HKD,HKD,3712079,False,dl holdings group limited
+REL.L,LSE,GBp,GBP,3709621,False,relx plc
+300487.SZ,Shenzhen,CNY,CNY,3672856,False,"sunresin new materials co.,ltd"
+8299.TWO,Taipei Exchange,TWD,TWD,3598605,False,phison electronics corp.
+ASM,NYSE American,USD,USD,3577709,False,avino silver & gold mines ltd.
+TER,NasdaqGS,USD,USD,3555232,False,"teradyne, inc."
+RMV.L,LSE,GBp,GBP,3544602,False,rightmove plc
+GFI,NYSE,USD,USD,3470195,False,gold fields limited
+5292.KL,Kuala Lumpur,MYR,MYR,3461149,False,uwc berhad
+4493.T,Tokyo,JPY,JPY,3457213,False,"cyber security cloud, inc."
+RELY,NasdaqGS,USD,USD,3438638,False,"remitly global, inc."
+INTU,NasdaqGS,USD,USD,3433753,False,intuit inc.
+3081.TWO,Taipei Exchange,TWD,TWD,3407599,False,landmark optoelectronics corporation
+603193.SS,Shanghai,CNY,CNY,3386675,False,"runben biotechnology co., ltd."
+HINDZINC.NS,NSE,INR,INR,3382219,False,hindustan zinc limited
+EOG,NYSE,USD,USD,3363016,False,"eog resources, inc."
+6531.TW,Taiwan,TWD,TWD,3358473,False,ap memory technology corporation
+7453.T,Tokyo,JPY,JPY,3352758,False,"ryohin keikaku co., ltd."
+P,NYSE,USD,USD,3287738,False,"everpure, inc."
+2360.TW,Taiwan,TWD,TWD,3258973,False,chroma ate inc.
+0388.HK,HKSE,HKD,HKD,3237275,False,hong kong exchanges and clearing limited
+600211.SS,Shanghai,CNY,CNY,3187147,False,tibet rhodiola pharmaceutical holding co.
+BHP,NYSE,USD,USD,3167551,False,bhp group limited
+ADMA,NasdaqGM,USD,USD,3127288,False,"adma biologics, inc."
+ETSY,NYSE,USD,USD,3057685,False,"etsy, inc."
+NTNX,NasdaqGS,USD,USD,3042104,False,"nutanix, inc."
+3092.T,Tokyo,JPY,JPY,3031956,False,"zozo, inc."
+MA,NYSE,USD,USD,3024300,False,mastercard incorporated
+SUPN,NasdaqGS,USD,USD,2997874,False,"supernus, inc."
+SMTC,NasdaqGS,USD,USD,2899801,False,semtech corporation
+ABUS,NasdaqGS,USD,USD,2882437,False,arbutus biopharma corporation
+SVM,NYSE American,USD,USD,2844272,False,silvercorp metals inc.
+AUTO.L,LSE,GBp,GBP,2798690,False,autotrader group plc
+LLY,NYSE,USD,USD,2781824,False,eli lilly and company
+6446.TW,Taiwan,TWD,TWD,2775575,False,pharmaessentia corporation
+PAYO,NasdaqGM,USD,USD,2769704,False,payoneer global inc.
+688188.SS,Shanghai,CNY,CNY,2765909,False,shanghai bochu electronic technology corporation limited
+INVE-B.ST,Stockholm,SEK,SEK,2757479,False,investor ab (publ)
+7233.KL,Kuala Lumpur,MYR,MYR,2754366,False,dufu technology corp. berhad
+BSY,NasdaqGS,USD,USD,2734308,False,"bentley systems, incorporated"
+DOCU,NasdaqGS,USD,USD,2726106,False,"docusign, inc."
+TPR,NYSE,USD,USD,2709617,False,"tapestry, inc."
+4519.T,Tokyo,JPY,JPY,2687445,False,"chugai pharmaceutical co., ltd."
+AU,NYSE,USD,USD,2683632,False,anglogold ashanti plc
+S68.SI,SES,SGD,SGD,2648396,False,singapore exchange limited
+JSLL.NS,NSE,INR,INR,2634974,False,jeena sikho lifecare limited
+9697.T,Tokyo,JPY,JPY,2533135,False,"capcom co., ltd."
+263860.KQ,KOSDAQ,KRW,KRW,2522089,False,"genians, inc."
+MLX.AX,ASX,AUD,AUD,2501643,False,metals x limited
+EXEL,NasdaqGS,USD,USD,2459827,False,"exelixis, inc."
+SSRM,NasdaqGS,USD,USD,2456687,False,ssr mining inc.
+ROLEXRINGS.NS,NSE,INR,INR,2360929,False,rolex rings limited
+WSE,NasdaqGS,USD,USD,2339841,False,wise group plc
+ROTO.NS,NSE,INR,INR,2319918,False,roto pumps limited
+6187.TWO,Taipei Exchange,TWD,TWD,2310834,False,"all ring tech co., ltd."
+ROR.L,LSE,GBp,GBP,2300010,False,rotork plc
+688278.SS,Shanghai,CNY,CNY,2298198,False,"xiamen amoytop biotech co., ltd."
+SUNPHARMA.NS,NSE,INR,INR,2286851,False,sun pharmaceutical industries limited
+4980.T,Tokyo,JPY,JPY,2255433,False,dexerials corporation
+RCM.AX,ASX,AUD,AUD,2196635,False,rapid critical metals limited
+PEGA,NasdaqGS,USD,USD,2174833,False,pegasystems inc.
+GAU,NYSE American,USD,USD,2167583,False,galiano gold inc.
+6146.T,Tokyo,JPY,JPY,2150296,False,disco corporation
+SAP.DE,XETRA,EUR,EUR,2139777,False,sap se
+GGP.AX,ASX,AUD,AUD,2138388,False,greatland resources limited
+MCX.NS,NSE,INR,INR,2134093,False,multi commodity exchange of india limited
+603868.SS,Shanghai,CNY,CNY,2100279,False,"shanghai flyco electrical appliance co., ltd."
+3491.TWO,Taipei Exchange,TWD,TWD,2090183,False,"universal microwave technology, inc."
+NYT,NYSE,USD,USD,2083890,False,the new york times company
+6442.TW,Taiwan,TWD,TWD,2069106,False,ezconn corporation
+HONASA.NS,NSE,INR,INR,2046114,False,honasa consumer limited
+NTAP,NasdaqGS,USD,USD,2034179,False,"netapp, inc."
+AEM,NYSE,USD,USD,2025643,False,agnico eagle mines limited
+TL.BK,Thailand,THB,THB,1991571,False,techlead next public company limited
+CTAS,NasdaqGS,USD,USD,1975182,False,cintas corporation
+A,NYSE,USD,USD,1909991,False,"agilent technologies, inc."
+2127.T,Tokyo,JPY,JPY,1907811,False,nihon m&a center holdings inc.
+5031.KL,Kuala Lumpur,MYR,MYR,1900317,False,time dotcom berhad
+ADSK,NasdaqGS,USD,USD,1896125,False,"autodesk, inc."
+GGG,NYSE,USD,USD,1886491,False,graco inc.
+HALO,NasdaqGS,USD,USD,1872274,False,"halozyme therapeutics, inc."
+L1G.AX,ASX,AUD,AUD,1862092,False,l1 group limited
+CMM.AX,ASX,AUD,AUD,1842510,False,capricorn metals ltd
+6532.T,Tokyo,JPY,JPY,1837313,False,"baycurrent, inc."
+SN,NYSE,USD,USD,1829414,False,"sharkninja, inc."
+WEBELSOLAR.NS,NSE,INR,INR,1815763,False,websol energy system limited
+3293.TWO,Taipei Exchange,TWD,TWD,1793958,False,"international games system co.,ltd."
+MC.BK,Thailand,THB,THB,1786328,False,mc group public company limited
+3923.T,Tokyo,JPY,JPY,1778648,False,"rakus co., ltd."
+3858.HK,HKSE,HKD,HKD,1756965,False,jiaxin international resources investment limited
+4475.T,Tokyo,JPY,JPY,1746388,False,hennge k.k.
+ITX.MC,MCE,EUR,EUR,1742456,False,"industria de diseño textil, s.a."
+KMT,NYSE,USD,USD,1739414,False,kennametal inc.
+YETI,NYSE,USD,USD,1725151,False,"yeti holdings, inc."
+CRMD,NasdaqGM,USD,USD,1724640,False,cormedix inc.
+EMR.AX,ASX,AUD,AUD,1718852,False,emerald resources nl
+6871.T,Tokyo,JPY,JPY,1689973,False,"micronics japan co., ltd."
+WPM,NYSE,USD,USD,1681182,False,wheaton precious metals corp.
+INCY,NasdaqGS,USD,USD,1658290,False,incyte corporation
+ORI,NYSE,USD,USD,1651951,False,old republic international corporation
+5289.TWO,Taipei Exchange,TWD,TWD,1637199,False,innodisk corporation
+ARIS,NYSE,USD,USD,1618750,False,aris mining corporation
+150900.KQ,KOSDAQ,KRW,KRW,1609052,False,"fasoo ai co.,ltd."
+RMBS,NasdaqGS,USD,USD,1601866,False,rambus inc.
+SPGI,NYSE,USD,USD,1579000,False,s&p global inc.
+2492.T,Tokyo,JPY,JPY,1573006,False,infomart corporation
+CAMS.NS,NSE,INR,INR,1565001,False,computer age management services limited
+FORM,NasdaqGS,USD,USD,1545195,False,"formfactor, inc."
+NESTLEIND.NS,NSE,INR,INR,1531450,False,nestlé india limited
+PARKIN.AE,Dubai,AED,AED,1483294,False,parkin company p.j.s.c.
+KEYS,NYSE,USD,USD,1469900,False,"keysight technologies, inc."
+CDSL.NS,NSE,INR,INR,1467602,False,central depository services (india) limited
+NBIX,NasdaqGS,USD,USD,1430700,False,"neurocrine biosciences, inc."
+688617.SS,Shanghai,CNY,CNY,1422641,False,apt medical inc.
+SCCO,NYSE,USD,USD,1415532,False,southern copper corporation
+0303.KL,Kuala Lumpur,MYR,MYR,1412431,False,alpha ivf group berhad
+4732.T,Tokyo,JPY,JPY,1407408,False,"uss co., ltd."
+253590.KQ,KOSDAQ,KRW,KRW,1397136,False,neosem inc.
+8789.T,Tokyo,JPY,JPY,1395718,False,fintech global incorporated
+VRTX,NasdaqGS,USD,USD,1392814,False,vertex pharmaceuticals incorporated
+9684.T,Tokyo,JPY,JPY,1373695,False,"square enix holdings co., ltd."
+CHKP,NasdaqGS,USD,USD,1369272,False,check point software technologies ltd.
+4259.T,Tokyo,JPY,JPY,1361890,False,exawizards inc.
+3030.TW,Taiwan,TWD,TWD,1353006,False,"test research, inc."
+SLDE,NasdaqGS,USD,USD,1334345,False,"slide insurance holdings, inc."
+0468.KL,Kuala Lumpur,MYR,MYR,1329180,False,unipac
+4536.T,Tokyo,JPY,JPY,1292206,False,"santen pharmaceutical co., ltd."
+SPARC.NS,NSE,INR,INR,1263296,False,sun pharma advanced research company limited
+7747.T,Tokyo,JPY,JPY,1245603,False,"asahi intecc co., ltd."
+3529.TWO,Taipei Exchange,TWD,TWD,1244222,False,ememory technology inc.
+ANF,NYSE,USD,USD,1238291,False,abercrombie & fitch co.
+002901.SZ,Shenzhen,CNY,CNY,1228179,False,double medical technology inc.
+MONC.MI,Milan,EUR,EUR,1212499,False,moncler s.p.a.
+TNE.AX,ASX,AUD,AUD,1210949,False,technology one limited
+4443.T,Tokyo,JPY,JPY,1196578,False,"sansan, inc."
+ULG.SI,SES,USD,USD,1190556,False,ultragreen.ai limited
+YELP,NYSE,USD,USD,1186380,False,yelp inc.
+N91.L,LSE,GBp,GBP,1186259,False,ninety one group
+9983.T,Tokyo,JPY,JPY,1171738,False,"fast retailing co., ltd."
+3219.TWO,Taipei Exchange,TWD,TWD,1157722,False,"aethertek technology co., ltd."
+MARKSANS.NS,NSE,INR,INR,1150950,False,marksans pharma limited
+BVN,NYSE,USD,USD,1142891,False,compañía de minas buenaventura s.a.a.
+BMXI,OTC Markets OTCID,USD,USD,1134564,False,brookmount explorations inc.
+MEGA.BK,Thailand,THB,THB,1123798,False,mega lifesciences public company limited
+603207.SS,Shanghai,CNY,CNY,1112251,False,"shanghai xiao fang pharmaceutical co.,ltd."
+NAM-INDIA.NS,NSE,INR,INR,1111643,False,nippon life india asset management limited
+SKS.AX,ASX,AUD,AUD,1105842,False,sks technologies group limited
+CARG,NasdaqGS,USD,USD,1101351,False,"cargurus, inc."
+301033.SZ,Shenzhen,CNY,CNY,1084579,False,"medprin regenerative medical technologies co., ltd."
+7741.T,Tokyo,JPY,JPY,1081490,False,hoya corporation
+CBOE,Cboe US,USD,USD,1071753,False,"cboe global markets, inc."
+TRAN.BA,Buenos Aires,ARS,ARS,1055147,False,compañía de transporte de energía eléctrica en alta tensión transener s.a.
+GPPL.NS,NSE,INR,INR,1054293,False,gujarat pipavav port limited
+7717.TWO,Taipei Exchange,TWD,TWD,1053404,False,lightel corporation
+CJ.TO,Toronto,CAD,CAD,1039250,False,cardinal energy ltd.
+4971.T,Tokyo,JPY,JPY,1034375,False,mec company ltd.
+6223.TWO,Taipei Exchange,TWD,TWD,1033134,False,mpi corporation
+4105.TWO,Taipei Exchange,TWD,TWD,1021731,False,tty biopharm company limited
+603444.SS,Shanghai,CNY,CNY,1018333,False,"g-bits network technology (xiamen) co., ltd."
+JUP.L,LSE,GBp,GBP,1002242,False,jupiter fund management plc
+KAMART.BK,Thailand,THB,THB,1001540,False,karmarts public company limited
+DSVSF,OTC Markets OTCQX,USD,USD,990203,False,discovery mining ltd.
+KFINTECH.NS,NSE,INR,INR,989409,False,kfin technologies limited
+1200.HK,HKSE,HKD,HKD,980561,False,midland holdings limited
+AUPH,NasdaqGM,USD,USD,973419,False,aurinia pharmaceuticals inc.
+0382.KL,Kuala Lumpur,MYR,MYR,963326,False,foodie media berhad
+ALGN,NasdaqGS,USD,USD,961743,False,"align technology, inc."
+IMAX,NYSE,USD,USD,961556,False,imax corporation
+PPS.AX,ASX,AUD,AUD,949155,False,praemium limited
+204620.KQ,KOSDAQ,KRW,KRW,948387,False,"global tax free co., ltd."
+MONY.L,LSE,GBp,GBP,947648,False,mony group plc
+EMAMILTD.NS,NSE,INR,INR,943156,False,emami limited
+5309.KL,Kuala Lumpur,MYR,MYR,936947,False,itmax system berhad
+HRMY,NasdaqGM,USD,USD,935451,False,"harmony biosciences holdings, inc."
+ALFA.L,LSE,GBp,GBP,929898,False,alfa financial software holdings plc
+GAMA.L,LSE,GBp,GBP,924654,False,gamma communications plc
+605098.SS,Shanghai,CNY,CNY,921763,False,"shanghai action education technology co.,ltd."
+HAL.NS,NSE,INR,INR,916078,False,hindustan aeronautics limited
+CVC.AS,Amsterdam,EUR,EUR,915194,False,cvc capital partners plc
+SIMO,NasdaqGS,USD,USD,909596,False,silicon motion technology corporation
+7956.T,Tokyo,JPY,JPY,907590,False,pigeon corporation
+SISB.BK,Thailand,THB,THB,905784,False,sisb public company limited
+BCG.L,LSE,EUR,EUR,903414,False,baltic classifieds group plc
+153A.T,Tokyo,JPY,JPY,860293,False,caulis inc.
+ANHYT.IS,Istanbul,TRY,TRY,846676,False,anadolu hayat emeklilik anonim sirketi
+NRDS,NasdaqGM,USD,USD,844054,False,"nerdwallet, inc."
+MCO,NYSE,USD,USD,834969,False,moody's corporation
+QLYS,NasdaqGS,USD,USD,823929,False,"qualys, inc."
+NANEXA.ST,Stockholm,SEK,SEK,823488,False,nanexa ab (publ)
+LUPIN.NS,NSE,INR,INR,809863,False,lupin limited
+OR,NYSE,USD,USD,804740,False,or royalties inc.
+PAYC,NYSE,USD,USD,798859,False,"paycom software, inc."
+MGTX,NasdaqGS,USD,USD,781004,False,meiragtx holdings plc
+FHI,NYSE,USD,USD,780422,False,"federated hermes, inc."
+PIDILITIND.NS,NSE,INR,INR,775085,False,pidilite industries limited
+ECO,NYSE,USD,USD,774774,False,okeanis eco tankers corp.
+2726.T,Tokyo,JPY,JPY,763023,False,"pal group holdings co., ltd."
+HDFCAMC.NS,NSE,INR,INR,762942,False,hdfc asset management company limited
+6902.TW,Taiwan,TWD,TWD,762475,False,"gogolook co., ltd."
+ULS,NYSE,USD,USD,745203,False,ul solutions inc.
+AUGO,NasdaqGS,USD,USD,744588,False,aura minerals inc.
+INSW,NYSE,USD,USD,739185,False,"international seaways, inc."
+ASML.AS,Amsterdam,EUR,EUR,730703,False,asml holding n.v.
+SEIC,NasdaqGS,USD,USD,726572,False,sei investments company
+OGC,NYSE,USD,USD,724267,False,oceanagold corporation
+CRUS,NasdaqGS,USD,USD,721648,False,"cirrus logic, inc."
+3595.TWO,Taipei Exchange,TWD,TWD,720781,False,"alliance material co., ltd."
+OSPN,NasdaqCM,USD,USD,716183,False,onespan inc.
+NMIH,NasdaqGM,USD,USD,714575,False,"nmi holdings, inc."
+6231.TWO,Taipei Exchange,TWD,TWD,711981,False,insyde software corp.
+6510.TWO,Taipei Exchange,TWD,TWD,707347,False,"chunghwa precision test tech. co., ltd."
+2670.T,Tokyo,JPY,JPY,703436,False,"abc-mart,inc."
+9766.T,Tokyo,JPY,JPY,693053,False,konami group corporation
+MANH,NasdaqGS,USD,USD,691622,False,"manhattan associates, inc."
+DIVISLAB.NS,NSE,INR,INR,681584,False,divi's laboratories limited
+BYIT.L,LSE,GBp,GBP,678782,False,bytes technology group plc
+ADFFOODS.NS,NSE,INR,INR,673051,False,adf foods limited
+KNEBV.HE,Helsinki,EUR,EUR,665135,False,kone oyj
+6058.T,Tokyo,JPY,JPY,662836,False,vector inc.
+2089.KL,Kuala Lumpur,MYR,MYR,647787,False,united plantations berhad
+7610.TW,Taiwan,TWD,TWD,645049,False,"lianyou metals co., ltd."
+GESHIP.NS,NSE,INR,INR,643166,False,the great eastern shipping company limited
+CDA.AX,ASX,AUD,AUD,637418,False,codan limited
+NWL.AX,ASX,AUD,AUD,637282,False,netwealth group limited
+FNV,NYSE,USD,USD,636012,False,franco-nevada corporation
+2059.TW,Taiwan,TWD,TWD,631408,False,"king slide works co., ltd."
+SIQ.AX,ASX,AUD,AUD,630559,False,smartgroup corporation ltd
+402340.KS,KSE,KRW,KRW,624831,False,"sk square co., ltd."
+THYROCARE.NS,NSE,INR,INR,621298,False,thyrocare technologies limited
+1818.KL,Kuala Lumpur,MYR,MYR,618636,False,bursa malaysia berhad
+PRDO,NasdaqGS,USD,USD,618409,False,perdoceo education corporation
+RGLD,NasdaqGS,USD,USD,611112,False,"royal gold, inc."
+PCTY,NasdaqGS,USD,USD,608595,False,paylocity holding corporation
+3563.TW,Taiwan,TWD,TWD,606334,False,machvision inc.
+WDO.TO,Toronto,CAD,CAD,604477,False,wesdome gold mines ltd.
+FPH.NZ,NZSE,NZD,NZD,601718,False,fisher & paykel healthcare corporation limited
+VCTR,NasdaqGS,USD,USD,601514,False,"victory capital holdings, inc."
+3687.T,Tokyo,JPY,JPY,600903,False,fixstars corporation
+HLNE,NasdaqGS,USD,USD,597938,False,hamilton lane incorporated
+RL,NYSE,USD,USD,596283,False,ralph lauren corporation
+TIPSMUSIC.NS,NSE,INR,INR,594997,False,tips music limited
+IHP.L,LSE,GBp,GBP,593456,False,integrafin holdings plc
+VOXR,NasdaqCM,USD,USD,591174,False,vox royalty corp.
+STB.OL,Oslo,NOK,NOK,590623,False,storebrand asa
+NIITMTS.NS,NSE,INR,INR,582939,False,niit learning systems limited
+BSM,NYSE,USD,USD,582509,False,"black stone minerals, l.p."
+ACUTAAS.NS,NSE,INR,INR,575339,False,acutaas chemicals limited
+SEZL,NasdaqCM,USD,USD,573659,False,sezzle inc.
+GNG.AX,ASX,AUD,AUD,570550,False,gr engineering services limited
+SPZ.AX,ASX,AUD,AUD,568142,False,smart parking limited
+BAJAJCON.NS,NSE,INR,INR,567728,False,bajaj consumer care limited
+IDXX,NasdaqGS,USD,USD,560624,False,"idexx laboratories, inc."
+2161.HK,HKSE,HKD,HKD,559180,False,jbm (healthcare) limited
+EIHOTEL.NS,NSE,INR,INR,557497,False,eih limited
+6465.TWO,Taipei Exchange,TWD,TWD,556135,False,atrack technology inc.
+BESI.AS,Amsterdam,EUR,EUR,555811,False,be semiconductor industries n.v.
+LPG,NYSE,USD,USD,551185,False,dorian lpg ltd.
+BORORENEW.NS,NSE,INR,INR,546034,False,borosil renewables limited
+TAS.AX,ASX,AUD,AUD,538938,False,tasman resources ltd
+HTO.AT,Athens,EUR,EUR,534622,False,hellenic telecommunications organization s.a.
+UTHR,NasdaqGS,USD,USD,521738,False,united therapeutics corporation
+TPL,NYSE,USD,USD,514869,False,texas pacific land corporation
+3617.TW,Taiwan,TWD,TWD,500911,False,"cyber power systems, inc."
+USHAMART.NS,NSE,INR,INR,492833,False,usha martin limited
+458870.KQ,KOSDAQ,KRW,KRW,492378,False,"seers co., ltd."
+4681.T,Tokyo,JPY,JPY,490556,False,"resorttrust, inc."
+6196.T,Tokyo,JPY,JPY,485725,False,"strike group co., ltd."
+BUX.AX,ASX,AUD,AUD,466578,False,buxton resources limited
+5212.TWO,Taipei Exchange,TWD,TWD,463287,False,"hyweb technology co., ltd."
+TK,NYSE,USD,USD,455853,False,teekay corporation ltd.
+8464.TW,Taiwan,TWD,TWD,453661,False,"nien made enterprise co., ltd."
+325A.T,Tokyo,JPY,JPY,452371,False,tential inc.
+COLPAL.NS,NSE,INR,INR,450026,False,colgate-palmolive (india) limited
+DNLM.L,LSE,GBp,GBP,444794,False,dunelm group plc
+3025.TW,Taiwan,TWD,TWD,440740,False,"loop telecommunication international, inc."
+AZM.MI,Milan,EUR,EUR,439336,False,azimut holding s.p.a.
+NSDL.BO,BSE,INR,INR,438273,False,national securities depository limited
+ASRNL.AS,Amsterdam,EUR,EUR,438218,False,asr nederland n.v.
+FSG.L,LSE,GBp,GBP,434826,False,foresight group holdings limited
+KISS-R.BK,Thailand,THB,THB,427373,False,rojukiss international public company limited
+5274.TWO,Taipei Exchange,TWD,TWD,421406,False,aspeed technology inc.
+451250.KQ,KOSDAQ,KRW,KRW,418439,False,"bbia co., ltd."
+2124.T,Tokyo,JPY,JPY,416996,False,"jac recruitment co., ltd."
+7103.KL,Kuala Lumpur,MYR,MYR,415668,False,spritzer bhd
+SNA,NYSE,USD,USD,410851,False,snap-on incorporated
+DBO.TO,Toronto,CAD,CAD,408367,False,d-box technologies inc.
+RVRC.ST,Stockholm,SEK,SEK,408332,False,rvrc group ab (publ)
+8111.T,Tokyo,JPY,JPY,405745,False,goldwin inc.
+OBEROIRLTY.NS,NSE,INR,INR,404943,False,oberoi realty limited
+ARGX,NasdaqGS,USD,USD,398269,False,argenx se
+TNK,NYSE,USD,USD,396600,False,teekay tankers ltd.
+RACE.MI,Milan,EUR,EUR,394846,False,ferrari n.v.
+4626.T,Tokyo,JPY,JPY,393836,False,"taiyo holdings co., ltd."
+KLINIQ-R.BK,Thailand,THB,THB,390405,False,the klinique medical clinic public company limited
+NRBBEARING.NS,NSE,INR,INR,377691,False,nrb bearings limited
+BONEX.ST,Stockholm,SEK,SEK,376862,False,bonesupport holding ab (publ)
+2170.T,Tokyo,JPY,JPY,376031,False,link and motivation inc.
+350A.T,Tokyo,JPY,JPY,375790,False,digital grid corporation
+POLR.L,LSE,GBp,GBP,372076,False,polar capital holdings plc
+STMN.SW,Swiss,CHF,CHF,370248,False,straumann holding ag
+DB1.DE,XETRA,EUR,EUR,369904,False,deutsche börse ag
+BIG.L,LSE,GBp,GBP,363904,False,big technologies plc
+SUPRIYA.NS,NSE,INR,INR,363823,False,supriya lifescience limited
+MSTCLTD.NS,NSE,INR,INR,363133,False,mstc limited
+ANANDRATHI.NS,NSE,INR,INR,362092,False,anand rathi wealth limited
+OR.PA,Paris,EUR,EUR,362052,False,l'oréal s.a.
+ARROWGREEN.NS,NSE,INR,INR,361221,False,arrow greentech limited
+6788.TWO,Taipei Exchange,TWD,TWD,357579,False,brillian network & automation integrated system co. ltd.
+RWAY.MI,Milan,EUR,EUR,355512,False,rai way s.p.a.
+LOPE,NasdaqGS,USD,USD,355083,False,"grand canyon education, inc."
+5243.T,Tokyo,JPY,JPY,353286,False,note inc.
+3769.T,Tokyo,JPY,JPY,348651,False,"gmo payment gateway, inc."
+278470.KS,KSE,KRW,KRW,346245,False,"apr co., ltd."
+AFMJF,OTC Markets OTCPK,USD,USD,344811,False,alphamin resources corp.
+7685.T,Tokyo,JPY,JPY,344421,False,"buysell technologies co.,ltd."
+INOXINDIA.NS,NSE,INR,INR,340107,False,inox india limited
+9416.T,Tokyo,JPY,JPY,339386,False,vision inc.
+COH.AX,ASX,AUD,AUD,339216,False,cochlear limited
+HDD.L,LSE,GBp,GBP,338024,False,hardide plc
+BELA.AT,Athens,EUR,EUR,334082,False,jumbo s.a.
+INDU-C.ST,Stockholm,SEK,SEK,333158,False,ab industrivärden (publ)
+8313.SR,Saudi,SAR,SAR,330566,False,rasan information technology company
+CONCORDBIO.NS,NSE,INR,INR,325971,False,concord biotech limited
+6191.T,Tokyo,JPY,JPY,325885,False,airtrip corp.
+2371.T,Tokyo,JPY,JPY,324373,False,"kakaku.com, inc."
+6741.TWO,Taipei Exchange,TWD,TWD,317957,False,"91app, inc."
+DAVE,NasdaqGM,USD,USD,317711,False,dave inc.
+MYCR.ST,Stockholm,SEK,SEK,306824,False,mycronic ab (publ)
+KAJARIACER.NS,NSE,INR,INR,303841,False,kajaria ceramics limited
+EFCIL.NS,NSE,INR,INR,302366,False,efc (i) limited
+EDU.AX,ASX,AUD,AUD,302039,False,edu holdings limited
+7730.T,Tokyo,JPY,JPY,300528,False,"mani, inc."
+SBC,NasdaqGM,USD,USD,300259,False,sbc medical group holdings incorporated
+7806.T,Tokyo,JPY,JPY,300105,False,"mtg co., ltd."
+UYFINCORP.NS,NSE,INR,INR,294501,False,u. y. fincorp limited
+ICICIAMC.NS,NSE,INR,INR,293734,False,icici prudential asset management company limited
+LALPATHLAB.NS,NSE,INR,INR,290799,False,dr. lal pathlabs limited
+6491.TW,Taiwan,TWD,TWD,290545,False,pegavision corporation
+IPCALAB.NS,NSE,INR,INR,289978,False,ipca laboratories limited
+319660.KQ,KOSDAQ,KRW,KRW,288815,False,psk inc.
+LUNMF,OTC Markets OTCPK,USD,USD,286069,False,lundin mining corporation
+SUDEEPPHRM.NS,NSE,INR,INR,285533,False,sudeep pharma limited
+5244.T,Tokyo,JPY,JPY,278696,False,"jig.jp co., ltd."
+KIRLPNU.NS,NSE,INR,INR,278621,False,kirloskar pneumatic company limited
+MHA.L,LSE,GBp,GBP,278146,False,mha plc
+CLEAN.NS,NSE,INR,INR,277082,False,clean science and technology limited
+263750.KQ,KOSDAQ,KRW,KRW,276472,False,pearl abyss corp.
+0009K0.KQ,KOSDAQ,KRW,KRW,276115,False,aimed bio inc.
+214150.KQ,KOSDAQ,KRW,KRW,273769,False,classys inc.
+9552.T,Tokyo,JPY,JPY,266281,False,"quants research institute holdings, inc."
+ALIVUS.NS,NSE,INR,INR,265770,False,alivus life sciences limited
+9279.T,Tokyo,JPY,JPY,264245,False,gift holdings inc.
+ARTG.V,TSXV,CAD,CAD,262952,False,artemis gold inc.
+CASS.JK,Jakarta,IDR,IDR,259519,False,pt cahaya aero services tbk
+ABSLAMC.NS,NSE,INR,INR,258496,False,aditya birla sun life amc limited
+CRAMC.NS,NSE,INR,INR,257319,False,canara robeco asset management company limited
+6071.T,Tokyo,JPY,JPY,257315,False,"ibj, inc."
+300080.KQ,KOSDAQ,KRW,KRW,256530,False,flitto inc.
+MEDP,NasdaqGS,USD,USD,255511,False,"medpace holdings, inc."
+RIGL,NasdaqGS,USD,USD,254380,False,"rigel pharmaceuticals, inc."
+UCB.BR,Brussels,EUR,EUR,252302,False,ucb sa
+3097.T,Tokyo,JPY,JPY,248701,False,the monogatari corporation
+TITLE.BK,Thailand,THB,THB,242829,False,rhom bho property public company limited
+STUDDS.NS,NSE,INR,INR,237245,False,studds accessories limited
+3556.TWO,Taipei Exchange,TWD,TWD,236619,False,egalax_empia technology inc.
+REC.L,LSE,GBp,GBP,235998,False,record plc
+5137.T,Tokyo,JPY,JPY,234105,False,smartdrive inc.
+AGESA.IS,Istanbul,TRY,TRY,233541,False,agesa hayat ve emeklilik anonim sirketi
+3679.T,Tokyo,JPY,JPY,233108,False,"zigexn co., ltd."
+CNC.L,LSE,GBp,GBP,232744,False,concurrent technologies plc
+7882.TWO,Taipei Exchange,TWD,TWD,230785,False,beiley biofund inc.
+EMPYF,OTC Markets OTCQX,USD,USD,227952,False,empress royalty corp.
+7861.TW,Taiwan,TWD,TWD,227046,False,bellwether electronic corp.
+3600.HK,HKSE,HKD,HKD,226677,False,modern dental group limited
+IPAR,NasdaqGS,USD,USD,222932,False,"interparfums, inc."
+262A.T,Tokyo,JPY,JPY,221965,False,intermestic inc.
+6454.T,Tokyo,JPY,JPY,219791,False,"max co., ltd."
+REA.AX,ASX,AUD,AUD,218938,False,rea group limited
+HAPPYFORGE.NS,NSE,INR,INR,217476,False,happy forgings limited
+INDRAMEDCO.NS,NSE,INR,INR,212689,False,indraprastha medical corporation limited
+2685.T,Tokyo,JPY,JPY,212085,False,"and st hd co.,ltd."
+PERVASIVE.BO,BSE,INR,INR,211103,False,pervasive commodities limited
+ALK-B.CO,Copenhagen,DKK,DKK,210128,False,alk-abelló a/s
+XZO,NYSE,USD,USD,209870,False,"exzeo group, inc."
+7822.TW,Taiwan,TWD,TWD,209559,False,"v5 technologies co., ltd."
+ITS.SI,SES,SGD,SGD,206777,False,info-tech systems ltd.
+VMD,NasdaqCM,USD,USD,202791,False,"viemed healthcare, inc."
+3046.T,Tokyo,JPY,JPY,201918,False,jins holdings inc.
+6027.T,Tokyo,JPY,JPY,200806,False,"bengo4.com,inc."
+A31.SI,SES,SGD,USD,59347520,True,addvalue technologies ltd
+1208.HK,HKSE,HKD,USD,31047657,True,mmg limited
+3998.HK,HKSE,HKD,CNY,29382581,True,bosideng international holdings limited
+3939.HK,HKSE,HKD,CNY,26418857,True,wanguo gold group limited
+1530.HK,HKSE,HKD,CNY,18745766,True,3sbio inc.
+3692.HK,HKSE,HKD,CNY,10264736,True,hansoh pharmaceutical group company limited
+ONON,NYSE,USD,CHF,8796440,True,on holding ag
+GMEXICOB.MX,Mexico,MXN,USD,8292830,True,"grupo méxico, s.a.b. de c.v."
+2020.HK,HKSE,HKD,CNY,8208464,True,anta sports products limited
+9999.HK,HKSE,HKD,CNY,7855438,True,"netease, inc."
+GQG.AX,ASX,AUD,USD,7676609,True,gqg partners inc.
+2142.HK,HKSE,HKD,USD,7439150,True,hbm holdings limited
+9992.HK,HKSE,HKD,CNY,6856964,True,pop mart international group limited
+PDD,NasdaqGS,USD,CNY,6850698,True,pdd holdings inc.
+RSG.AX,ASX,AUD,USD,6743215,True,resolute mining limited
+VAR.OL,Oslo,NOK,USD,6533906,True,vår energi asa
+PAF.L,LSE,GBp,USD,6503073,True,pan african resources plc
+9633.HK,HKSE,HKD,CNY,5894899,True,"nongfu spring co., ltd."
+9911.HK,HKSE,HKD,USD,4953699,True,newborn town inc.
+2096.HK,HKSE,HKD,CNY,4792702,True,simcere pharmaceutical group limited
+ISRA.TA,Tel Aviv,ILA,USD,4584069,True,isramco negev 2 limited partnership
+PRU.AX,ASX,AUD,USD,4099270,True,perseus mining limited
+AHTS.OL,Oslo,NOK,USD,3582633,True,ahts group ltd.
+2400.HK,HKSE,HKD,CNY,3241417,True,xd inc.
+DNO.OL,Oslo,NOK,USD,3040467,True,dno asa
+SFR.AX,ASX,AUD,USD,2252459,True,sandfire resources limited
+5TP.SI,SES,SGD,USD,2226080,True,cnmc goldmine holdings limited
+1318.HK,HKSE,HKD,CNY,1805753,True,"mao geping cosmetics co., ltd."
+ENH.OL,Oslo,NOK,USD,1782764,True,sed energy holdings plc
+2099.HK,HKSE,HKD,USD,1597590,True,china gold international resources corp. ltd.
+LKNCY,OTC Markets OTCID,USD,CNY,1575814,True,luckin coffee inc.
+HOC.L,LSE,GBp,USD,1435062,True,hochschild mining plc
+AKRBP.OL,Oslo,NOK,USD,1425646,True,aker bp asa
+3306.HK,HKSE,HKD,CNY,1423047,True,jnby design limited
+DRD.JO,Johannesburg,ZAc,ZAR,1401764,True,drdgold limited
+ADYEY,OTC Markets OTCPK,USD,EUR,1335804,True,adyen n.v.
+HACK.ST,Stockholm,SEK,EUR,1293309,True,hacksaw ab (publ)
+1681.HK,HKSE,HKD,CNY,1148581,True,consun pharmaceutical group limited
+1837.HK,HKSE,HKD,CNY,1148488,True,natural food international holding limited
+CNS.L,LSE,GBp,USD,1125444,True,corero network security plc
+SLP.L,LSE,GBp,USD,1096963,True,sylvania platinum limited
+DPM.TO,Toronto,CAD,USD,1055447,True,dpm metals inc.
+1167.HK,HKSE,HKD,CNY,907239,True,"jacobio pharmaceuticals group co., ltd."
+GMIN.TO,Toronto,CAD,USD,778037,True,g mining ventures corp.
+KNT.TO,Toronto,CAD,USD,774700,True,k92 mining inc.
+660A.T,Tokyo,JPY,,765263,True,"receptionist, inc."
+FRES.L,LSE,GBp,USD,758022,True,fresnillo plc
+PHOE.TA,Tel Aviv,ILA,ILS,710507,True,phoenix financial ltd.
+AXL.V,TSXV,CAD,USD,667072,True,arrow exploration corp.
+EDV.L,LSE,GBp,USD,621454,True,endeavour mining plc
+1523.HK,HKSE,HKD,USD,549936,True,plover bay technologies limited
+CXZ.AX,ASX,AUD,USD,511450,True,connexion mobility ltd
+2489.HK,HKSE,HKD,CNY,510676,True,persistence resources group ltd
+CML.JO,Johannesburg,ZAc,ZAR,508855,True,coronation fund managers limited
+1712.HK,HKSE,HKD,AUD,471533,True,dragon gold mining limited
+NXSN.TA,Tel Aviv,ILA,USD,468903,True,"nextvision stabilized systems, ltd."
+TASE.TA,Tel Aviv,ILA,ILS,420154,True,the tel-aviv stock exchange ltd.
+VLE.TO,Toronto,CAD,USD,407852,True,valeura energy inc.
+BETS-B.ST,Stockholm,SEK,EUR,406544,True,betsson ab (publ)
+TXR.TO,Toronto,CAD,USD,403062,True,torex resources inc.
+CERT.V,TSXV,CAD,USD,369480,True,cerrado gold inc.
+CGS.AX,ASX,AUD,USD,355713,True,cogstate limited
+SRB.L,LSE,GBp,USD,340278,True,serabi gold plc
+OKEA.OL,Oslo,NOK,USD,303098,True,okea asa
+MMY.V,TSXV,CAD,USD,271900,True,monument mining limited
+PNOR.OL,Oslo,NOK,USD,266973,True,petronor e&p asa
+HESAY,OTC Markets OTCPK,USD,EUR,256987,True,hermès international société en commandite par actions
+2660.HK,HKSE,HKD,CNY,228185,True,zengame technology holding limited
+MJS.V,TSXV,CAD,USD,211191,True,majestic gold corp.
